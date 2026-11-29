@@ -13,7 +13,7 @@ export function EmptyState({
 }) {
   return (
     <div className="col-span-full rounded-3xl border border-dashed border-slate-300 bg-white/70 px-6 py-14 text-center">
-      <div className="mx-auto mb-5 grid size-12 place-items-center rounded-2xl bg-amber-100 font-black text-orange-600">
+      <div className="mx-auto mb-5 grid size-12 place-items-center rounded-2xl bg-violet-100 font-black text-violet-700">
         S
       </div>
       <h3 className="text-lg font-bold text-slate-900">{title}</h3>

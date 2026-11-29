@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
 @import 'tailwindcss';
 
 @theme {
@@ -46,7 +46,7 @@
   }
 
   .primary-button:hover {
-    background: #111111;
+    background: #6d28d9;
     transform: translateY(-1px);
   }
 
@@ -167,9 +167,9 @@
 
 .dark-color-background {
   background:
-    radial-gradient(circle at 12% 18%, rgba(124, 58, 237, 0.3), transparent 28rem),
-    radial-gradient(circle at 88% 84%, rgba(167, 139, 250, 0.16), transparent 25rem),
-    #1e1b4b;
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.16), transparent 28rem),
+    radial-gradient(circle at 88% 84%, rgba(196, 181, 253, 0.22), transparent 25rem),
+    linear-gradient(135deg, #6d28d9 0%, #7c3aed 55%, #5b21b6 100%);
 }
 
 .hero-grid {

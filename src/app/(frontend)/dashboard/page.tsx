@@ -1,4 +1,4 @@
-﻿import Link from 'next/link'
+import Link from 'next/link'
 import { Brand } from '@/components/Brand'
 
 const entries = [
@@ -8,7 +8,7 @@ const entries = [
     title: 'Découvrir des projets et développer mes compétences',
     description:
       'Explorez les équipes ouvertes, les opportunités et les profils qui peuvent compléter le vôtre.',
-    accent: 'bg-violet-600',
+    accent: 'bg-violet-600 text-white',
     badge: 'ET',
   },
   {
@@ -17,7 +17,7 @@ const entries = [
     title: 'Trouver des talents et lancer une collaboration',
     description:
       'Identifiez rapidement les compétences disponibles et découvrez les projets actifs du campus.',
-    accent: 'bg-blue-200',
+    accent: 'bg-violet-100 text-violet-700',
     badge: 'EN',
   },
 ]
@@ -44,7 +44,7 @@ export default function DashboardEntryPage() {
               key={entry.href}
             >
               <span
-                className={`grid size-14 place-items-center rounded-2xl ${entry.accent} text-sm font-black text-slate-950`}
+                className={`grid size-14 place-items-center rounded-2xl ${entry.accent} text-sm font-black`}
               >
                 {entry.badge}
               </span>

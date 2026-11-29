@@ -1,4 +1,4 @@
-﻿import Link from 'next/link'
+import Link from 'next/link'
 import { Brand } from '@/components/Brand'
 
 export default function InscriptionPage() {
@@ -95,25 +95,25 @@ export default function InscriptionPage() {
               <p className="mt-1 text-sm text-violet-200">Rendez vos compétences visibles</p>
             </div>
 
-            {/* Card 02 - Équipe bleu clair */}
-            <div className="rounded-2xl bg-blue-100 p-6">
-              <span className="text-xs font-mono text-blue-400">02</span>
+            {/* Card 02 - Équipe violet clair */}
+            <div className="rounded-2xl border border-violet-200 bg-violet-100 p-6">
+              <span className="text-xs font-mono text-violet-500">02</span>
               <h3 className="mt-2 text-2xl font-black text-slate-900">Équipe</h3>
-              <p className="mt-1 text-sm text-slate-500">Trouvez des profils complémentaires</p>
+              <p className="mt-1 text-sm text-slate-600">Trouvez des profils complémentaires</p>
             </div>
 
-            {/* Card 03 - Projet sombre */}
-            <div className="rounded-2xl bg-slate-900 p-6 text-white">
-              <span className="text-xs font-mono text-slate-400">03</span>
+            {/* Card 03 - Projet blanc */}
+            <div className="rounded-2xl border border-violet-200 bg-white p-6 text-slate-900 shadow-sm">
+              <span className="text-xs font-mono text-violet-500">03</span>
               <h3 className="mt-2 text-2xl font-black">Projet</h3>
-              <p className="mt-1 text-sm text-slate-400">Apprenez par la pratique</p>
+              <p className="mt-1 text-sm text-slate-500">Apprenez par la pratique</p>
             </div>
 
-            {/* Card 04 - Portfolio sombre */}
-            <div className="rounded-2xl bg-slate-900 p-6 text-white">
-              <span className="text-xs font-mono text-slate-400">04</span>
+            {/* Card 04 - Portfolio violet */}
+            <div className="rounded-2xl bg-violet-500 p-6 text-white">
+              <span className="text-xs font-mono text-violet-200">04</span>
               <h3 className="mt-2 text-2xl font-black">Portfolio</h3>
-              <p className="mt-1 text-sm text-slate-400">Valorisez chaque réalisation</p>
+              <p className="mt-1 text-sm text-violet-100">Valorisez chaque réalisation</p>
             </div>
           </div>
 

@@ -6,13 +6,13 @@ export default function OpportunitiesPage() {
   return (
     <main className="colorful-page min-h-screen">
       <SiteHeader />
-      <section className="overflow-hidden bg-slate-950 text-white">
+      <section className="relative overflow-hidden border-b border-violet-100 bg-white/85 text-slate-950 backdrop-blur-sm">
         <div className="mx-auto max-w-7xl px-5 py-18 lg:px-8">
-          <p className="eyebrow text-amber-300">Missions, défis et événements</p>
-          <h1 className="mt-4 max-w-4xl text-4xl font-black tracking-[-.045em] sm:text-5xl">
+          <p className="eyebrow text-violet-600">Missions, défis et événements</p>
+          <h1 className="mt-4 max-w-4xl text-4xl font-black tracking-[-.045em] text-slate-950 sm:text-5xl">
             Des opportunités pour apprendre en faisant.
           </h1>
-          <p className="mt-5 max-w-xl text-sm leading-6 text-slate-400">
+          <p className="mt-5 max-w-xl text-sm leading-6 text-slate-600">
             Concours, hackathons, bénévolat et missions proposés par des organisations vérifiées.
           </p>
         </div>

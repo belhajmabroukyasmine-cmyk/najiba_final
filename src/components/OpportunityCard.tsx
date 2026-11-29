@@ -1,4 +1,4 @@
-﻿import Link from 'next/link'
+import Link from 'next/link'
 import type { Opportunity } from '@/data/skillbridge'
 
 export function OpportunityCard({
@@ -9,9 +9,9 @@ export function OpportunityCard({
   showAction?: boolean
 }) {
   return (
-    <article className="rounded-3xl border border-slate-200 bg-white p-6 transition hover:border-orange-300 hover:shadow-[0_20px_50px_rgba(81,58,21,.08)]">
+    <article className="rounded-3xl border border-violet-100 bg-white p-6 shadow-[0_18px_45px_rgba(124,58,237,.06)] transition hover:border-violet-300 hover:shadow-[0_20px_50px_rgba(124,58,237,.12)]">
       <div className="flex items-center justify-between gap-3">
-        <span className="chip bg-orange-50 text-orange-700">{opportunity.type}</span>
+        <span className="chip bg-violet-100 text-violet-700">{opportunity.type}</span>
         {opportunity.location && (
           <span className="text-xs font-medium text-slate-400">{opportunity.location}</span>
         )}
@@ -22,7 +22,7 @@ export function OpportunityCard({
       </p>
       <div className="mt-5 flex flex-wrap gap-2">
         {opportunity.skills.slice(0, 4).map((skill) => (
-          <span className="chip" key={skill}>
+          <span className="chip bg-violet-50 text-violet-700" key={skill}>
             {skill}
           </span>
         ))}
@@ -31,7 +31,7 @@ export function OpportunityCard({
         <p className="text-sm font-semibold text-slate-700">{opportunity.owner}</p>
         {showAction && (
           <Link
-            className="rounded-xl bg-slate-950 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600"
+            className="rounded-xl bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-violet-700"
             href="/dashboard/etudiant"
           >
             Découvrir
