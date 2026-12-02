@@ -68,36 +68,36 @@ export default function HomePage() {
           <div className="relative mx-auto w-full max-w-xl">
             <div className="absolute -left-10 top-16 size-40 rounded-full bg-[#ddd6fe] blur-3xl" />
             <div className="absolute -right-12 bottom-6 size-48 rounded-full bg-violet-300 blur-3xl" />
-            <div className="relative rotate-1 rounded-[36px] border border-violet-200 bg-white p-5 shadow-[0_30px_100px_rgba(124,58,237,.16)]">
-              <div className="rounded-[26px] bg-gradient-to-br from-violet-600 to-violet-800 p-6 text-white">
+            <div className="relative rotate-1 rounded-[36px] border border-slate-200 bg-white p-5 shadow-[0_30px_100px_rgba(48,49,80,.13)]">
+              <div className="rounded-[26px] bg-[#1e1b4b] p-6 text-white">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold uppercase tracking-[.14em] text-violet-200">
+                  <span className="text-xs font-semibold uppercase tracking-[.14em] text-slate-400">
                     Projet à la une
                   </span>
-                  <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white">
+                  <span className="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-semibold text-emerald-300">
                     Équipe ouverte
                   </span>
                 </div>
                 <h2 className="mt-8 text-3xl font-bold tracking-tight">Campus Energy Lab</h2>
-                <p className="mt-3 max-w-sm text-sm leading-6 text-violet-100">
+                <p className="mt-3 max-w-sm text-sm leading-6 text-slate-300">
                   Une application intelligente pour mesurer et réduire la consommation énergétique
                   du campus.
                 </p>
                 <div className="mt-6 flex flex-wrap gap-2">
                   {['React', 'Électronique', 'Communication'].map((skill) => (
                     <span
-                      className="rounded-full border border-white/20 bg-white/15 px-3 py-1.5 text-xs font-medium"
+                      className="rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-medium"
                       key={skill}
                     >
                       {skill}
                     </span>
                   ))}
                 </div>
-                <div className="mt-10 flex items-center justify-between border-t border-white/15 pt-5">
+                <div className="mt-10 flex items-center justify-between border-t border-white/10 pt-5">
                   <div className="flex -space-x-2">
                     {['A', 'Y', 'M'].map((letter) => (
                       <span
-                        className="grid size-9 place-items-center rounded-full border-2 border-violet-700 bg-white text-xs font-bold text-violet-700"
+                        className="grid size-9 place-items-center rounded-full border-2 border-[#1e1b4b] bg-violet-400 text-xs font-bold"
                         key={letter}
                       >
                         {letter}
@@ -187,10 +187,10 @@ export default function HomePage() {
                 ],
               ].map(([number, title, text]) => (
                 <div className="grid gap-4 py-8 first:pt-0 sm:grid-cols-[60px_1fr]" key={number}>
-                  <span className="font-mono text-sm text-violet-200">{number}</span>
+                  <span className="font-mono text-sm text-violet-300">{number}</span>
                   <div>
                     <h3 className="text-xl font-bold">{title}</h3>
-                    <p className="mt-2 max-w-xl text-sm leading-6 text-violet-100">{text}</p>
+                    <p className="mt-2 max-w-xl text-sm leading-6 text-slate-300">{text}</p>
                   </div>
                 </div>
               ))}
