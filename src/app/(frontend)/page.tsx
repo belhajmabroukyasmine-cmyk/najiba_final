@@ -23,7 +23,7 @@ const roles = [
 export default function HomePage() {
   return (
     <main>
-      <SiteHeader />
+      <SiteHeader showAuth />
       <section className="hero-color-wash relative overflow-hidden border-b border-slate-200/70">
         <div className="hero-grid absolute inset-0 opacity-60" />
         <div className="relative mx-auto grid min-h-[740px] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.08fr_.92fr] lg:px-8 lg:py-28">
